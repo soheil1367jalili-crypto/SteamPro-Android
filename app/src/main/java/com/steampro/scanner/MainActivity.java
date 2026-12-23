@@ -44,7 +44,7 @@ public class MainActivity extends Activity {
     private void scan(){
         try{
             IntentIntegrator i=new IntentIntegrator(this);
-            i.setDesiredBarcodeFormats(IntentIntegrator.QR_CODE_TYPES);
+i.setDesiredBarcodeFormats(java.util.Collections.singletonList(IntentIntegrator.QR_CODE));
             i.setPrompt("کد QR دستگاه را مقابل دوربین بگیرید");
             i.setBeepEnabled(false);i.setOrientationLocked(false);
             i.initiateScan();
